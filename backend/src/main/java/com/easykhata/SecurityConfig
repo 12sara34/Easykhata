@@ -1,0 +1,4 @@
+.requestMatchers("/api/register", "/error").permitAll()
+.requestMatchers("/api/admin/**").hasRole("ADMIN")
+.requestMatchers("/api/my/**").hasRole("CUSTOMER")
+.anyRequest().authenticated()
